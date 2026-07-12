@@ -1,6 +1,6 @@
 services:
 
-# docker mysql image
+# This is docker mysql image
 
   db:
     image: mysql:8.0
@@ -18,7 +18,7 @@ services:
     volumes:
       - db_data:/var/lib/mysql
 
-# docker wordpress image
+# This is docker wordpress image
 
   wordpress:
     image: wordpress:latest
@@ -39,7 +39,7 @@ services:
       WORDPRESS_DB_PASSWORD: ${MYSQL_PASSWORD}
       WORDPRESS_DB_NAME: ${MYSQL_DATABASE}
 
-# Docker volume
+# This is Docker volume
 
     volumes:
       - wp_data:/var/www/html
